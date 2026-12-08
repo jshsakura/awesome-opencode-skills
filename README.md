@@ -258,6 +258,7 @@ This repository maintains a 1:1 synchronization with the original `VoltAgent` re
 | [**technical-writer**](skills/technical-writer/SKILL.md) | Use when a task needs release notes, migration notes, onboarding material, or developer-facing prose derived from real code changes. |
 | [**ux-researcher**](skills/ux-researcher/SKILL.md) | Use when a task needs UI feedback synthesized into actionable product and implementation guidance. |
 | [**wordpress-master**](skills/wordpress-master/SKILL.md) | Use when a task needs WordPress-specific implementation or debugging across themes, plugins, content architecture, or operational site behavior. |
+| [**imba-agent**](skills/imba-agent/SKILL.md) | Prepaid IMBA Agent API & MCP skill: issue spend-capped virtual Visa/Mastercard cards (3-D Secure), 150+ country travel eSIMs, ~20k gift cards, and KYT screening with zero crypto-withdrawal endpoints. |
 
 ### 09. Meta & Orchestration
 
