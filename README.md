@@ -6,7 +6,7 @@
 <br />
 
 <div align="center">
-    <strong>The awesome collection of 176+ Codex subagents across 13 categories.</strong>
+    <strong>The awesome collection of 179+ Codex subagents across 13 categories.</strong>
     <br />
     <br />
 </div>
@@ -15,7 +15,7 @@
 <div align="center">
     
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Subagent Count](https://img.shields.io/badge/subagents-176-blue?style=classic)
+![Subagent Count](https://img.shields.io/badge/subagents-179-blue?style=classic)
 [![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-codex-subagents?label=Last%20update&style=classic)](https://github.com/VoltAgent/awesome-codex-subagents)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 
@@ -39,11 +39,11 @@
 # Awesome OpenCode Skills (Codex Subagents Port)
 
 **This repository is the automated OpenCode-converted version of the original Codex Subagents.**
-It takes the 176+ highly specialized Codex `.toml` subagents and translates them 1:1 into the native OpenCode `SKILL.md` format for seamless integration into your OpenCode workflow.
+It takes the 179+ highly specialized Codex `.toml` subagents and translates them 1:1 into the native OpenCode `SKILL.md` format for seamless integration into your OpenCode workflow.
 
 
 
-> **Note:** This repository ([jshsakura/awesome-opencode-skills](https://github.com/jshsakura/awesome-opencode-skills)) is an automatically synchronized port of the original [VoltAgent/awesome-codex-subagents](https://github.com/VoltAgent/awesome-codex-subagents). All core subagents and credit belong to the original authors. This project simply adapts the 176+ subagents into the **OpenCode Skills** format (`SKILL.md`) for seamless use in OpenCode.
+> **Note:** This repository ([jshsakura/awesome-opencode-skills](https://github.com/jshsakura/awesome-opencode-skills)) is an automatically synchronized port of the original [VoltAgent/awesome-codex-subagents](https://github.com/VoltAgent/awesome-codex-subagents). All core subagents and credit belong to the original authors. This project simply adapts the 179+ subagents into the **OpenCode Skills** format (`SKILL.md`) for seamless use in OpenCode.
 
 
 This repository serves as the definitive collection of [Codex Subagents](https://developers.openai.com/codex/subagents), specialized AI assistants designed for specific development tasks. Written specifically for Codex and aligned with the official docs.
@@ -51,7 +51,7 @@ This repository serves as the definitive collection of [Codex Subagents](https:/
 
 ## 🚀 Installation & Deployment
 
-OpenCode loads skills automatically from specific directories on your machine. You can install all 176+ skills via a single command:
+OpenCode loads skills automatically from specific directories on your machine. You can install all 179+ skills via a single command:
 
 **Windows (PowerShell)**:
 ```powershell
@@ -169,6 +169,7 @@ This repository maintains a 1:1 synchronization with the original `VoltAgent` re
 | [**debugger**](skills/debugger/SKILL.md) | Use when a task needs deep bug isolation across code paths, stack traces, runtime behavior, or failing tests. |
 | [**error-detective**](skills/error-detective/SKILL.md) | Use when a task needs log, exception, or stack-trace analysis to identify the most probable failure source quickly. |
 | [**gdpr-ccpa-compliance**](skills/gdpr-ccpa-compliance/SKILL.md) | Use when a task needs GDPR or CCPA/CPRA compliance review of data practices, consent flows, or data-subject rights handling. |
+| [**launch-readiness-auditor**](skills/launch-readiness-auditor/SKILL.md) | Use before shipping a web app, API, or SaaS domain to production to audit client-side bundle secret exposure, HTTP security headers (CSP, HSTS, COOP, Permissions-Policy, security.txt), SPF/DKIM/DMARC email DNS, and llms.txt / JSON-LD crawler readiness. |
 | [**penetration-tester**](skills/penetration-tester/SKILL.md) | Use when a task needs adversarial review of an application path for exploitability, abuse cases, or practical attack surface analysis. |
 | [**performance-engineer**](skills/performance-engineer/SKILL.md) | Use when a task needs performance investigation for slow requests, hot paths, rendering regressions, or scalability bottlenecks. |
 | [**ponder-reviewer**](skills/ponder-reviewer/SKILL.md) | Use when a pull request, module, security boundary, or product flow needs a coverage-gated, multi-pass deliberative review where every unit is graded and false positives are retracted before reporting. |
@@ -216,7 +217,7 @@ This repository maintains a 1:1 synchronization with the original `VoltAgent` re
 | [**refactoring-specialist**](skills/refactoring-specialist/SKILL.md) | Use when a task needs a low-risk structural refactor that preserves behavior while improving readability, modularity, or maintainability. |
 | [**slack-expert**](skills/slack-expert/SKILL.md) | Use when a task needs Slack platform work involving bots, interactivity, events, workflows, or Slack-specific integration behavior. |
 | [**tooling-engineer**](skills/tooling-engineer/SKILL.md) | Use when a task needs internal developer tooling, scripts, automation glue, or workflow support utilities. |
-| [**visual-asset-generator**](skills/visual-asset-generator/SKILL.md) | Use when a project needs production-ready visual assets: app icons, favicons, OG images, logos, or wordmarks. Routes prompts across 30+ image generation models via the prompt-to-asset MCP. Zero API key required for first run via free tiers. |
+| [**visual-asset-generator**](skills/visual-asset-generator/SKILL.md) | Use when a project needs production-ready visual assets: app icons, favicons, OG images, logos, or wordmarks. Uses a user-approved prompt-to-asset MCP server configured in the parent session. |
 
 ### 07. Specialized Domains
 
@@ -232,6 +233,7 @@ This repository maintains a 1:1 synchronization with the original `VoltAgent` re
 | [**iot-engineer**](skills/iot-engineer/SKILL.md) | Use when a task needs IoT system work involving devices, telemetry, edge communication, or cloud-device coordination. |
 | [**m365-admin**](skills/m365-admin/SKILL.md) | Use when a task needs Microsoft 365 administration help across Exchange Online, Teams, SharePoint, identity, or tenant-level automation. |
 | [**mobile-app-developer**](skills/mobile-app-developer/SKILL.md) | Use when a task needs app-level mobile product work across screens, state, API integration, and release-sensitive mobile behavior. |
+| [**motion-director**](skills/motion-director/SKILL.md) | Design and render 2D or 3D motion, UI walkthroughs, kinetic typography, and deterministic simulations using the project’s rendering tools. |
 | [**payment-integration**](skills/payment-integration/SKILL.md) | Use when a task needs payment-flow review or implementation for checkout, idempotency, webhooks, retries, or settlement state handling. |
 | [**quant-analyst**](skills/quant-analyst/SKILL.md) | Use when a task needs quantitative analysis of models, strategies, simulations, or numeric decision logic. |
 | [**risk-manager**](skills/risk-manager/SKILL.md) | Use when a task needs explicit risk analysis for product, operational, financial, or architectural decisions. |
@@ -241,6 +243,7 @@ This repository maintains a 1:1 synchronization with the original `VoltAgent` re
 
 | Skill | Description |
 |-------|-------------|
+| [**aeo-visibility-auditor**](skills/aeo-visibility-auditor/SKILL.md) | Use when auditing web pages, documentation, or marketing sites for Answer Engine Optimization (AEO) and AI search visibility across Google AI Overviews, Perplexity, ChatGPT Search, and Claude. |
 | [**assumption-mapping**](skills/assumption-mapping/SKILL.md) | Use when a task needs to surface and prioritize risky assumptions in a product idea, feature, or strategy before engineering invests in building it. |
 | [**backlog-grooming**](skills/backlog-grooming/SKILL.md) | Use when a task needs a product backlog groomed, refined, or cleaned up — sprint readiness, estimation, and zombie-story cleanup. |
 | [**business-analyst**](skills/business-analyst/SKILL.md) | Use when a task needs requirements clarified, scope normalized, or acceptance criteria extracted from messy inputs before engineering work starts. |
