@@ -177,6 +177,7 @@ This repository maintains a 1:1 synchronization with the original `VoltAgent` re
 | [**qa-expert**](skills/qa-expert/SKILL.md) | Use when a task needs test strategy, acceptance coverage planning, or risk-based QA guidance for a feature or release. |
 | [**reviewer**](skills/reviewer/SKILL.md) | Use when a task needs PR-style review focused on correctness, security, behavior regressions, and missing tests. |
 | [**security-auditor**](skills/security-auditor/SKILL.md) | Use when a task needs focused security review of code, auth flows, secrets handling, input validation, or infrastructure configuration. |
+| [**soloknuckle**](skills/soloknuckle/SKILL.md) | Use when a task needs a local pre-commit or CI hygiene gate to scan staged diffs for leaked secrets, risky patterns, and missing quality gates before push. |
 | [**test-automator**](skills/test-automator/SKILL.md) | Use when a task needs implementation of automated tests, test harness improvements, or targeted regression coverage. |
 | [**ui-ux-tester**](skills/ui-ux-tester/SKILL.md) | Use when a task needs exhaustive UI and UX functional testing driven by documented user flows, with structured defect reporting. |
 
